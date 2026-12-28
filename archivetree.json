@@ -6,13 +6,15 @@
       "items": [
         {
           "name": "曼麗 - 濃情《頭版限量編號HQII》2022",
-          "url": "https://archive.org/download/manli-passiona/manli-passiona_vbr.m3u"
+          "url": "https://archive.org/download/manli-passiona/manli-passiona_vbr.m3u",
+          "image": "https://dn601302.us.archive.org/0/items/manli-passiona/Cover.jpg"
         }
       ]
     },
     {
       "name": "Musicmaster Age Pee Feat. Shipra - No Hip Hop (1990)",
-      "url": "https://archive.org/download/03-no-hip-hop-do-it-in-the-mix_202506/03-no-hip-hop-do-it-in-the-mix_202506_vbr.m3u"
+      "url": "https://archive.org/download/03-no-hip-hop-do-it-in-the-mix_202506/03-no-hip-hop-do-it-in-the-mix_202506_vbr.m3u",
+      "image": "https://ia800407.us.archive.org/22/items/03-no-hip-hop-do-it-in-the-mix_202506/R-1287005-1670019815-3954.jpg"
     }
   ]
 }
