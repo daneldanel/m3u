@@ -1,20 +1,1465 @@
 {
-  "name": "ArchiveOrg",
-  "items": [
-    {
-      "name": "Veson Tang",
-      "items": [
-        {
-          "name": "曼麗 - 濃情《頭版限量編號HQII》2022",
-          "url": "https://archive.org/download/manli-passiona/manli-passiona_vbr.m3u",
-          "image": "https://dn601302.us.archive.org/0/items/manli-passiona/Cover.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Musicmaster Age Pee Feat. Shipra - No Hip Hop (1990)",
-      "url": "https://github.com/daneldanel/m3u/raw/refs/heads/main/a.m3u",
-      "image": "https://ia800407.us.archive.org/22/items/03-no-hip-hop-do-it-in-the-mix_202506/R-1287005-1670019815-3954.jpg"
-    }
-  ]
+	"name": "ArchiveOrg",
+	"items": [
+		{
+			"name": "Veson Tang",
+			"items": [
+				{
+					"name": "B.08 Best Audiophile Voices Vol.8 (2004) FLAC",
+					"url": "https://archive.org/download/lossless-2004-acoustic-audiophile-voices-.flac/lossless-2004-acoustic-audiophile-voices-.flac_vbr.m3u",
+					"image": "https://archive.org/download/lossless-2004-acoustic-audiophile-voices-.flac/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.01 Best Audiophile Voices Vol.1 (1993) FLAC",
+					"url": "https://archive.org/download/best-audiophile-voices-vol.1-1993/best-audiophile-voices-vol.1-1993_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-voices-vol.1-1993/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.02 Best Audiophile Voices Vol.2 (1998) FLAC",
+					"url": "https://archive.org/download/best-audiophile-voices-vol.2-1998/best-audiophile-voices-vol.2-1998_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-voices-vol.2-1998/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.03 Best Audiophile Voices Vol.3 (2004) FLAC",
+					"url": "https://archive.org/download/best-audiophile-voices-vol.3-2004/best-audiophile-voices-vol.3-2004_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-voices-vol.3-2004/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.04 Best Audiophile Voices Vol.4 (2005) FLAC",
+					"url": "https://archive.org/download/best-audiophile-voices-vol.4-2005/best-audiophile-voices-vol.4-2005_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-voices-vol.4-2005/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.06 Best Audiophile Voices Vol.6 (2009) FLAC",
+					"url": "https://archive.org/download/best-audiophile-voices-vol.6-2009/best-audiophile-voices-vol.6-2009_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-voices-vol.6-2009/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.07 Best Audiophile Voices Vol.7 (2011) FLAC",
+					"url": "https://archive.org/download/best-audiophile-voices-vol.7-2011/best-audiophile-voices-vol.7-2011_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-voices-vol.7-2011/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.05 Best Audiophile Voices Vol.5 (2007) FLAC.",
+					"url": "https://archive.org/download/best-audiophile-voices-vol.5-2007-Flac/best-audiophile-voices-vol.5-2007-Flac_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-voices-vol.5-2007-Flac/__ia_thumb.jpg"
+				},
+				{
+					"name": "P.8 Best Audiophile Voices VIII",
+					"url": "https://archive.org/download/p.8-best-audiophile-voices-viii/p.8-best-audiophile-voices-viii_vbr.m3u",
+					"image": "https://archive.org/download/p.8-best-audiophile-voices-viii/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.01 VA - Jazz and Beatles (Double Edition) (2012)(Mp3@320kbps)",
+					"url": "https://archive.org/download/jazz-and-beatles/jazz-and-beatles_vbr.m3u",
+					"image": "https://archive.org/download/jazz-and-beatles/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.07 蔡琴精選103首無損歌曲合集 WAV格式分享",
+					"url": "https://archive.org/download/tsai-chin-103-songs-share/tsai-chin-103-songs-share_vbr.m3u",
+					"image": "https://archive.org/download/tsai-chin-103-songs-share/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.08 蔡琴精選 Hi Fi頂級人聲天碟試音蔡琴-WAV格式分享",
+					"url": "https://archive.org/download/tsai-chin-12-songs-share/tsai-chin-12-songs-share_vbr.m3u",
+					"image": "https://archive.org/download/tsai-chin-12-songs-share/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.09 (蔡琴老歌) 絕對珍藏 - 三洋飛碟 UFO - 8516 版 WAV 格式分享",
+					"url": "https://archive.org/download/tsai-chin-10-songs-share/tsai-chin-10-songs-share_vbr.m3u",
+					"image": "https://archive.org/download/tsai-chin-10-songs-share/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.10 極品發燒測試天碟系列《試音王2012》HQCD - WAV",
+					"url": "https://archive.org/download/audiophile-test-2012/audiophile-test-2012_vbr.m3u",
+					"image": "https://archive.org/download/audiophile-test-2012/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.11 張靚穎 - BANG THE WORLD巡迴演唱會2017 FLAC",
+					"url": "https://archive.org/download/14._20200909/14._20200909_vbr.m3u",
+					"image": "https://archive.org/download/14._20200909/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.03 Lex Vandyke-This Is It & Other Great Michael Jackson Songs 2009 (Mp3@320kbps)",
+					"url": "https://archive.org/download/lex-vandyke-this-is-it-other-great-michael-jackson-songs-2009/lex-vandyke-this-is-it-other-great-michael-jackson-songs-2009_vbr.m3u",
+					"image": "https://archive.org/download/lex-vandyke-this-is-it-other-great-michael-jackson-songs-2009/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.55 Lex Vandyke-The HI-FI sound of Latin Guitar 拉丁吉他金曲（FLAC）",
+					"url": "https://archive.org/download/the-hi-fi-sound-of-latin-guitar/the-hi-fi-sound-of-latin-guitar_vbr.m3u",
+					"image": "https://archive.org/download/the-hi-fi-sound-of-latin-guitar/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.54 Lex Vandyke-Latin Sound of Shanghai拉丁夜上海 Flac Format",
+					"url": "https://archive.org/download/latin-sound-of-shanghai/latin-sound-of-shanghai_vbr.m3u",
+					"image": "https://archive.org/download/latin-sound-of-shanghai/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.05 Veson Favorite Song-Part Two (Mp3@320kbps)",
+					"url": "https://archive.org/download/veson-favorite-song-part-two/veson-favorite-song-part-two_vbr.m3u",
+					"image": "https://archive.org/download/veson-favorite-song-part-two/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.12 孫露 (一抹傷) DTS (WAV分軌) 誘人心弦的靈魂女聲",
+					"url": "https://archive.org/download/sun-lu-scratch-wav/sun-lu-scratch-wav_vbr.m3u",
+					"image": "https://archive.org/download/sun-lu-scratch-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.13 川井郁子 - 絕對精選 - HQCD - APE + CUE + WAV",
+					"url": "https://archive.org/download/kawai-ikuko-absolute-selection/kawai-ikuko-absolute-selection_vbr.m3u",
+					"image": "https://archive.org/download/kawai-ikuko-absolute-selection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.14 賞極品 陳潔麗《監聽王 NO.1 》 APE + CUE + WAV",
+					"url": "https://archive.org/download/the-best-chen-jieli-listening-to-the-king/the-best-chen-jieli-listening-to-the-king_vbr.m3u",
+					"image": "https://archive.org/download/the-best-chen-jieli-listening-to-the-king/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.15 （全球限量版）惠威（T200A 試音碟）HQCD + APE + CUE + WAV",
+					"url": "https://archive.org/download/huiwei-t200a-shi-yin-die-wav/huiwei-t200a-shi-yin-die-wav_vbr.m3u",
+					"image": "https://archive.org/download/huiwei-t200a-shi-yin-die-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.16 惠威試音天碟 Vol.1（人聲試音碟）APE + CUE + WAV",
+					"url": "https://archive.org/download/huiwei-ren-shi-yin-die-wav/huiwei-ren-shi-yin-die-wav_vbr.m3u",
+					"image": "https://archive.org/download/huiwei-ren-shi-yin-die-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.17 惠威試音天碟 Vol.2 (綜合試音1) APE + CUE + WAV",
+					"url": "https://archive.org/download/hivi-hear-the-difference/hivi-hear-the-difference_vbr.m3u",
+					"image": "https://archive.org/download/hivi-hear-the-difference/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.18 惠威試音天碟 Vol.3 (綜合試音2) APE + CUE + WAV",
+					"url": "https://archive.org/download/hivi-hear-the-difference-Vo-3/hivi-hear-the-difference-Vo-3_vbr.m3u",
+					"image": "https://archive.org/download/hivi-hear-the-difference-Vo-3/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.19 惠威試音天碟 Vol.4 (綜合試音3) APE + CUE + WAV",
+					"url": "https://archive.org/download/hivi-hear-the-difference-Vo-34/hivi-hear-the-difference-Vo-34_vbr.m3u",
+					"image": "https://archive.org/download/hivi-hear-the-difference-Vo-34/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.20 惠威試音天碟 Vol.5 (綜合試音4) 立體聲 Flac",
+					"url": "https://archive.org/download/hivi-hear-the-difference-Vol-5/hivi-hear-the-difference-Vol-5_vbr.m3u",
+					"image": "https://archive.org/download/hivi-hear-the-difference-Vol-5/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.21 DTS 震撼人聲 - 極品珍藏版 2.CD（CD 01 - WAV）",
+					"url": "https://archive.org/download/dts-shocks-the-human-voice-wav/dts-shocks-the-human-voice-wav_vbr.m3u",
+					"image": "https://archive.org/download/dts-shocks-the-human-voice-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.22 DTS 震撼人聲 - 極品珍藏版 2.CD（CD 02 - WAV）",
+					"url": "https://archive.org/download/dts-shocks-the-human-voice-wav-cd-2/dts-shocks-the-human-voice-wav-cd-2_vbr.m3u",
+					"image": "https://archive.org/download/dts-shocks-the-human-voice-wav-cd-2/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.23 模擬之聲慢刻 CD 試音天品（壹）UPDTS-WAV分軌",
+					"url": "https://archive.org/download/audition-tianpin-one/audition-tianpin-one_vbr.m3u",
+					"image": "https://archive.org/download/audition-tianpin-one/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.24 模擬之聲慢刻 CD 試音天品（貳）歐美人聲 CUE + WAV",
+					"url": "https://archive.org/download/Audition-Tianpin-two/Audition-Tianpin-two_vbr.m3u",
+					"image": "https://archive.org/download/Audition-Tianpin-two/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.06 (Dan.Gibson) Solitudes.Forest.Piano (Mp3 @ 320kbps)",
+					"url": "https://archive.org/download/Solitudes.Forest.Piano/Solitudes.Forest.Piano_vbr.m3u",
+					"image": "https://archive.org/download/Solitudes.Forest.Piano/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.07（Dan.Gibson）Zen Escape（2002）WAV",
+					"url": "https://archive.org/download/Dan-Gibson-Zen-Escape-2002/Dan-Gibson-Zen-Escape-2002_vbr.m3u",
+					"image": "https://archive.org/download/Dan-Gibson-Zen-Escape-2002/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.08 Dan Gibson's Solitudes - Siesta Beach (Spanish Guitar) (Mp3 @ 320kbps)",
+					"url": "https://archive.org/download/Dan-Gibson-Solitudes-Siesta-Beach/Dan-Gibson-Solitudes-Siesta-Beach_vbr.m3u",
+					"image": "https://archive.org/download/Dan-Gibson-Solitudes-Siesta-Beach/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.09 Dan Gibson - What A Wonderful World - 2004 - WAV",
+					"url": "https://archive.org/download/dan-gibson-what-a-wonderful-world/dan-gibson-what-a-wonderful-world_vbr.m3u",
+					"image": "https://archive.org/download/dan-gibson-what-a-wonderful-world/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.10 Dan Gibson - Seaside Retreat - 2002 - WAV",
+					"url": "https://archive.org/download/dan-gibson-seaside-retreat-2002/dan-gibson-seaside-retreat-2002_vbr.m3u",
+					"image": "https://archive.org/download/dan-gibson-seaside-retreat-2002/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.11 Dan Gibson - Dock Of The Bay - 2006 - WAV",
+					"url": "https://archive.org/download/dan-gibson-dock-of-the-bay-2006/dan-gibson-dock-of-the-bay-2006_vbr.m3u",
+					"image": "https://archive.org/download/dan-gibson-dock-of-the-bay-2006/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.12 Dan Gibson - Forest - Guitar - 2002 - WAV",
+					"url": "https://archive.org/download/dan-gibson-forest-guitar-2002-wav/dan-gibson-forest-guitar-2002-wav_vbr.m3u",
+					"image": "https://archive.org/download/dan-gibson-forest-guitar-2002-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.25 金曲人聲磁場 鄧紫棋 2014（試音鄧紫棋 DSD）WAV",
+					"url": "https://archive.org/download/audition-deng-ziqi-2014-wav/audition-deng-ziqi-2014-wav_vbr.m3u",
+					"image": "https://archive.org/download/audition-deng-ziqi-2014-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.27 BEYOND.醇經典.經典情歌精選 2005.WAV",
+					"url": "https://archive.org/download/beyond.-mellow-classics.selection-2005-wav/beyond.-mellow-classics.selection-2005-wav_vbr.m3u",
+					"image": "https://archive.org/download/beyond.-mellow-classics.selection-2005-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.28 蔡琴 - 龍的傳人 2004（引進版）DTS - WAV",
+					"url": "https://archive.org/download/tsai-chin-the-descendant-of-the-dragon-2004-wav/tsai-chin-the-descendant-of-the-dragon-2004-wav_vbr.m3u",
+					"image": "https://archive.org/download/tsai-chin-the-descendant-of-the-dragon-2004-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.29 HIFI頂級人聲測試天碟（試音鄧麗君）WAV",
+					"url": "https://archive.org/download/audition-teresa-teng-2010-wav/audition-teresa-teng-2010-wav_vbr.m3u",
+					"image": "https://archive.org/download/audition-teresa-teng-2010-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.30 HI-FI頂級人聲測試天碟（試音張國榮）WAV",
+					"url": "https://archive.org/download/audition-leslie-cheung-2012-wav/audition-leslie-cheung-2012-wav_vbr.m3u",
+					"image": "https://archive.org/download/audition-leslie-cheung-2012-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.31 HI-FI 頂級人聲測試天碟 - 孫露（HI-FI國語老歌 2CD）2015 - WAV",
+					"url": "https://archive.org/download/sun-lu-hifi-mandarin-old-songs-2cd-wav/sun-lu-hifi-mandarin-old-songs-2cd-wav_vbr.m3u",
+					"image": "https://archive.org/download/sun-lu-hifi-mandarin-old-songs-2cd-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.32 陳果 - 淺醉一生 HQCD - Wav Format",
+					"url": "https://archive.org/download/chen-guo-light-drunk-life/chen-guo-light-drunk-life_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-light-drunk-life/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.33 蔡琴（風華絕代）6N純銀鍍膜（正版CD低速原抓） Wav Format",
+					"url": "https://archive.org/download/cai-qin-peerless-fenghua/cai-qin-peerless-fenghua_vbr.m3u",
+					"image": "https://archive.org/download/cai-qin-peerless-fenghua/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.34 蔡琴 2003 - SACD BEST COLLECTION（華納唱片）Wav Format",
+					"url": "https://archive.org/download/tsai-ching-sacd-best-collection/tsai-ching-sacd-best-collection_vbr.m3u",
+					"image": "https://archive.org/download/tsai-ching-sacd-best-collection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.35 發燒試音 - 效果完美的鑒賞極品 - 金耳朵 - 發燒民樂 - Wav Format",
+					"url": "https://archive.org/download/the-perfect-result-for-appreciation/the-perfect-result-for-appreciation_vbr.m3u",
+					"image": "https://archive.org/download/the-perfect-result-for-appreciation/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.51 小野麗莎 - Lisa Ono Brasil - Wav Format",
+					"url": "https://archive.org/download/lisa-ono-brasil/lisa-ono-brasil_vbr.m3u",
+					"image": "https://archive.org/download/lisa-ono-brasil/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.52 小野麗莎 櫻花戀 LISA ONO - JAPAO - Wav Format",
+					"url": "https://archive.org/download/lisa-ono-japao-wav/lisa-ono-japao-wav_vbr.m3u",
+					"image": "https://archive.org/download/lisa-ono-japao-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.36 童麗粵語十大金曲 HQCD - Ⅱ - Wav Format",
+					"url": "https://archive.org/download/hqcd-ii-wav/hqcd-ii-wav_vbr.m3u",
+					"image": "https://archive.org/download/hqcd-ii-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.37 童麗 - 情濃恨更濃 DSD 粵語經典 韻味十足 - Wav Format",
+					"url": "https://archive.org/download/tong-li-stronger-love-and-hatred-wav/tong-li-stronger-love-and-hatred-wav_vbr.m3u",
+					"image": "https://archive.org/download/tong-li-stronger-love-and-hatred-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.38 童麗 - 最愛 DTS_5.1 民歌小天后 - Wav Format",
+					"url": "https://archive.org/download/02._20200924/02._20200924_vbr.m3u",
+					"image": "https://archive.org/download/02._20200924/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.39 孫露 - 試機孫露 - AMCD - Wav Format",
+					"url": "https://archive.org/download/test-machine-sun-lu-amcd-wav/test-machine-sun-lu-amcd-wav_vbr.m3u",
+					"image": "https://archive.org/download/test-machine-sun-lu-amcd-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.40 效果完美 鑒賞極品 孫露 - 精挑細選 - 王牌女聲 - DSD - Wav Format",
+					"url": "https://archive.org/download/sun-lu-selected-ace-female-voice-wav/sun-lu-selected-ace-female-voice-wav_vbr.m3u",
+					"image": "https://archive.org/download/sun-lu-selected-ace-female-voice-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.12 Jheena Lodwick Greatest Wav",
+					"url": "https://archive.org/download/jheena-lodwick-greatest-wav/jheena-lodwick-greatest-wav_vbr.m3u",
+					"image": "https://archive.org/download/jheena-lodwick-greatest-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.41 陳果（幻影 HQCD）正版CD低速原抓 - Wav Format",
+					"url": "https://archive.org/download/chen-guo-phantom-hqcd/chen-guo-phantom-hqcd_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-phantom-hqcd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.43 陳果 此情可待 A2HD4 + HQCD - Wav Format",
+					"url": "https://archive.org/download/chen-guo-this-love-can-be-waited-a2hd4-hqcd-wav/chen-guo-this-love-can-be-waited-a2hd4-hqcd-wav_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-this-love-can-be-waited-a2hd4-hqcd-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.44 陳果（經典金曲發燒版 LPCD45）Wav Format",
+					"url": "https://archive.org/download/chen-guo-classic-golden-melody-fever-version/chen-guo-classic-golden-melody-fever-version_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-classic-golden-melody-fever-version/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.45 陳果 - 喝彩 A2HD4 + HQCD - Wav Format",
+					"url": "https://archive.org/download/chen-guo-cheers-a2hd4-hqcd-wav/chen-guo-cheers-a2hd4-hqcd-wav_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-cheers-a2hd4-hqcd-wav/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.46 陳果 塗鴉文化（Vol.1 有空來坐坐）Wav Format",
+					"url": "https://archive.org/download/chen-guo-album-come-and-sit-when-you-have-time/chen-guo-album-come-and-sit-when-you-have-time_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-album-come-and-sit-when-you-have-time/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.47 陳果 塗鴉文化（Vol.2 印象）Wav Format",
+					"url": "https://archive.org/download/graffiti-culture-chen-guo-vol.2-impression/graffiti-culture-chen-guo-vol.2-impression_vbr.m3u",
+					"image": "https://archive.org/download/graffiti-culture-chen-guo-vol.2-impression/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.48 陳果 塗鴉文化（Vol.3 無心睡眠）Wav Format",
+					"url": "https://archive.org/download/graffiti-culture-chen-guo-vol.3-wuxin-sleep/graffiti-culture-chen-guo-vol.3-wuxin-sleep_vbr.m3u",
+					"image": "https://archive.org/download/graffiti-culture-chen-guo-vol.3-wuxin-sleep/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.49 陳果 塗鴉文化（Vol.4 女人香）Wav Format",
+					"url": "https://archive.org/download/chen-guo-graffiti-culture-vol.4-woman-fragrance/chen-guo-graffiti-culture-vol.4-woman-fragrance_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-graffiti-culture-vol.4-woman-fragrance/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.50 陳果 塗鴉文化（Vol.5 討你喜歡）Wav Format",
+					"url": "https://archive.org/download/chen-guo-graffiti-culture-vol.5-love-you/chen-guo-graffiti-culture-vol.5-love-you_vbr.m3u",
+					"image": "https://archive.org/download/chen-guo-graffiti-culture-vol.5-love-you/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.14 Norah Jones - Live At Ronnie Scott's (2018) Flac Format",
+					"url": "https://archive.org/download/norah-jones-live-at-ronnie-scotts-2018/norah-jones-live-at-ronnie-scotts-2018_vbr.m3u",
+					"image": "https://archive.org/download/norah-jones-live-at-ronnie-scotts-2018/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.57 陳奕迅 粵語金曲45首（2006 我的最好時代 3CD 合集）Wav Format",
+					"url": "https://archive.org/download/Eason-Chan-My-Best-Time/Eason-Chan-My-Best-Time_vbr.m3u",
+					"image": "https://archive.org/download/Eason-Chan-My-Best-Time/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.13 Dan Gibson - Solitudes. Ocean Surf - 頂級大自然音樂-幽靜系列 Wav Format",
+					"url": "https://archive.org/download/dan-gibson-solitudes.-ocean-surf/dan-gibson-solitudes.-ocean-surf_vbr.m3u",
+					"image": "https://archive.org/download/dan-gibson-solitudes.-ocean-surf/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.59 張學友·永遠的歌神·50首金曲·3CD 合集 - Wav Format",
+					"url": "https://archive.org/download/jacky-cheung-eternal-song-god/jacky-cheung-eternal-song-god_vbr.m3u",
+					"image": "https://archive.org/download/jacky-cheung-eternal-song-god/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.60 梅艷芳·2004·梅·憶錄 - 粵語金曲·50首·3CD合集·Wav Format",
+					"url": "https://archive.org/download/anita-mui.2004.mei.memorial-golden-song/anita-mui.2004.mei.memorial-golden-song_vbr.m3u",
+					"image": "https://archive.org/download/anita-mui.2004.mei.memorial-golden-song/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.61 盧冠廷創作經典集2CD - 香港 -1994 Wav Format",
+					"url": "https://archive.org/download/lu-guantings-creation-classics-2cd-hong-kong/lu-guantings-creation-classics-2cd-hong-kong_vbr.m3u",
+					"image": "https://archive.org/download/lu-guantings-creation-classics-2cd-hong-kong/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.62 HI-FI頂級人聲測試天碟 2011（試音學友 DXD）Wav Format",
+					"url": "https://archive.org/download/jacky-cheung-2011-audition/jacky-cheung-2011-audition_vbr.m3u",
+					"image": "https://archive.org/download/jacky-cheung-2011-audition/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.63 （情歌伴舞-精裝版Disc A+B）Wav Format",
+					"url": "https://archive.org/download/love-song-and-dance-hardcover-disc-ab/love-song-and-dance-hardcover-disc-ab_vbr.m3u",
+					"image": "https://archive.org/download/love-song-and-dance-hardcover-disc-ab/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.14 David Davidson - Silver Screen Classics - Wav Format",
+					"url": "https://archive.org/download/david-davidson-silver-screen-classics/david-davidson-silver-screen-classics_vbr.m3u",
+					"image": "https://archive.org/download/david-davidson-silver-screen-classics/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.65 莫文蔚（我們在中場相遇）2018 DTS-ES Wav Format",
+					"url": "https://archive.org/download/karen-mok-we-met-in-midfield/karen-mok-we-met-in-midfield_vbr.m3u",
+					"image": "https://archive.org/download/karen-mok-we-met-in-midfield/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.15 世界古典名曲精選系列（莫扎特小提琴協奏曲DSD）原版引進2CD Wav Format",
+					"url": "https://archive.org/download/mozart-violin-concerto/mozart-violin-concerto_vbr.m3u",
+					"image": "https://archive.org/download/mozart-violin-concerto/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.64 群星 -（經典情歌歌伴舞 3CD）38首舞曲精選 Wav Format",
+					"url": "https://archive.org/download/classic-love-song-with-dance/classic-love-song-with-dance_vbr.m3u",
+					"image": "https://archive.org/download/classic-love-song-with-dance/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.16 菲爾.G.古爾丁推薦系列 - 享譽世界的莫扎特小夜曲 2CD Wav Format",
+					"url": "https://archive.org/download/the-best-mozart-serenade-gems/the-best-mozart-serenade-gems_vbr.m3u",
+					"image": "https://archive.org/download/the-best-mozart-serenade-gems/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.66 童麗.首張粵語大碟專輯（零時十分) Wav Format",
+					"url": "https://archive.org/download/Tong-Li-Album-2013/Tong-Li-Album-2013_vbr.m3u",
+					"image": "https://archive.org/download/Tong-Li-Album-2013/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.67 王菲 - 菲常傳奇-白天鵝版 - 紫水晶 2-CD Wav Format",
+					"url": "https://archive.org/download/faye-wong-is-very-legendary-amethyst-2cd/faye-wong-is-very-legendary-amethyst-2cd_vbr.m3u",
+					"image": "https://archive.org/download/faye-wong-is-very-legendary-amethyst-2cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.68 蔡琴 - 海上良宵2011香港演唱會 2CD - 2011年全32首 - Flac Format",
+					"url": "https://archive.org/download/tsai-chin-good-night-on-the-sea/tsai-chin-good-night-on-the-sea_vbr.m3u",
+					"image": "https://archive.org/download/tsai-chin-good-night-on-the-sea/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.69 林子祥縱橫樂壇35周年6CD收錄108首跨廠牌EMI-華納最難忘經典歌曲 - Wav Format",
+					"url": "https://archive.org/download/George-Lam-s-35th-Anniversary-6CD/George-Lam-s-35th-Anniversary-6CD_vbr.m3u",
+					"image": "https://archive.org/download/George-Lam-s-35th-Anniversary-6CD/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.70 鄭秀文（2010 Love Mi 世界巡迴演唱會香港站 2CD）Wav Format",
+					"url": "https://archive.org/download/sammi-cheng-2010-love-mi-world-tour-hong-kong-station/sammi-cheng-2010-love-mi-world-tour-hong-kong-station_vbr.m3u",
+					"image": "https://archive.org/download/sammi-cheng-2010-love-mi-world-tour-hong-kong-station/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.72 李玟1994-2008年新歌+精選 豪華典藏限量盤 -Wav Format",
+					"url": "https://archive.org/download/Coco-Lee-1994-2008-New-Songs-Best-Selections/Coco-Lee-1994-2008-New-Songs-Best-Selections_vbr.m3u",
+					"image": "https://archive.org/download/Coco-Lee-1994-2008-New-Songs-Best-Selections/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.73 陳佳（又見鄧麗君3CD合集）UPDTS-Wav Format",
+					"url": "https://archive.org/download/chen-jia-meets-teresa-teng-3cd-collection/chen-jia-meets-teresa-teng-3cd-collection_vbr.m3u",
+					"image": "https://archive.org/download/chen-jia-meets-teresa-teng-3cd-collection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.74 恰恰情音樂舞曲專輯3CD（康喬 - 謝采妘 1989）Wav Format",
+					"url": "https://archive.org/download/kang-qiao-xie-caiyuan-1989-cha-cha-3cd_202010/kang-qiao-xie-caiyuan-1989-cha-cha-3cd_202010_vbr.m3u",
+					"image": "https://archive.org/download/kang-qiao-xie-caiyuan-1989-cha-cha-3cd_202010/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.75 王傑32首成名金曲 監聽珍藏版《傑作》Wav Format",
+					"url": "https://archive.org/download/wang-jies-32-famous-songs/wang-jies-32-famous-songs_vbr.m3u",
+					"image": "https://archive.org/download/wang-jies-32-famous-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.76 王傑 - 模擬之聲慢刻CD 王傑粵語金曲[日本母帶] Wav Format",
+					"url": "https://archive.org/download/wang-jie-cantonese-golden-melody/wang-jie-cantonese-golden-melody_vbr.m3u",
+					"image": "https://archive.org/download/wang-jie-cantonese-golden-melody/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.21 喜多郎（至尊精選 2CD）1999 Wav Format",
+					"url": "https://archive.org/download/kitaro-premium-selection-2cd/kitaro-premium-selection-2cd_vbr.m3u",
+					"image": "https://archive.org/download/kitaro-premium-selection-2cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.77 付娜 - 發燒古箏 3CD - 42首金曲 Wav Format",
+					"url": "https://archive.org/download/fu-na-fever-guzheng-3cd/fu-na-fever-guzheng-3cd_vbr.m3u",
+					"image": "https://archive.org/download/fu-na-fever-guzheng-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.78 離不開陳百強紀念歌集.80 - 93年 2CD（36首金曲 ） Wav Format",
+					"url": "https://archive.org/download/chen-baiqiang-memorial-song-collection.-80-93/chen-baiqiang-memorial-song-collection.-80-93_vbr.m3u",
+					"image": "https://archive.org/download/chen-baiqiang-memorial-song-collection.-80-93/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.79 姚斯婷《Angle 天使 (DSD)》Wav Format",
+					"url": "https://archive.org/download/yao-si-ting-angle-dsd-2013/yao-si-ting-angle-dsd-2013_vbr.m3u",
+					"image": "https://archive.org/download/yao-si-ting-angle-dsd-2013/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.17 《The Shadows 20 Golden Greats》1977 Flac Format",
+					"url": "https://archive.org/download/the-shadows-20-golden-greats-1977/the-shadows-20-golden-greats-1977_vbr.m3u",
+					"image": "https://archive.org/download/the-shadows-20-golden-greats-1977/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.80 華麗驁艷效果完美的鑒賞極品-陳潔麗（監聽王NO.1）Wav Format",
+					"url": "https://archive.org/download/chen-jieli-monitor-king-no.1/chen-jieli-monitor-king-no.1_vbr.m3u",
+					"image": "https://archive.org/download/chen-jieli-monitor-king-no.1/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.81 HIFI頂級人聲測試天碟 磁性深情《金裝孫露》Wav Format",
+					"url": "https://archive.org/download/golden-sun-lu/golden-sun-lu_vbr.m3u",
+					"image": "https://archive.org/download/golden-sun-lu/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.22 The Very Best of TAS 2019 (絕對之聲2019 - 16首精選金曲) Wav Format",
+					"url": "https://archive.org/download/the-very-best-of-tas-2019/the-very-best-of-tas-2019_vbr.m3u",
+					"image": "https://archive.org/download/the-very-best-of-tas-2019/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.82 群星（真發燒 - 粵唱粵經典 - 3CD 精選金曲54首）Wav Format",
+					"url": "https://archive.org/download/cantonese-classics-selection-3cd/cantonese-classics-selection-3cd_vbr.m3u",
+					"image": "https://archive.org/download/cantonese-classics-selection-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.83 許冠傑 - 4in1金藏集 4CD 80首金曲 Wav Format",
+					"url": "https://archive.org/download/sam-hui-4in1-gold-collection-4cd/sam-hui-4in1-gold-collection-4cd_vbr.m3u",
+					"image": "https://archive.org/download/sam-hui-4in1-gold-collection-4cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.84 陳潔麗《試音嚴選》 2CD UPDTS-Wav Format",
+					"url": "https://archive.org/download/chen-jieli-audition-carefully-selected/chen-jieli-audition-carefully-selected_vbr.m3u",
+					"image": "https://archive.org/download/chen-jieli-audition-carefully-selected/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.23 真空管錄音30年特別版（德國版HD） - Wav Format",
+					"url": "https://archive.org/download/vacuum-tube-recording-30-years-special-edition/vacuum-tube-recording-30-years-special-edition_vbr.m3u",
+					"image": "https://archive.org/download/vacuum-tube-recording-30-years-special-edition/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.85 古箏天碟《极度魔箏LPCD45》德國黑膠 Wav Format",
+					"url": "https://archive.org/download/guzheng-tiandie-extreme-magic-zheng/guzheng-tiandie-extreme-magic-zheng_vbr.m3u",
+					"image": "https://archive.org/download/guzheng-tiandie-extreme-magic-zheng/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.86 四大天后《歷年經典全紀錄》3CD合一共48首金曲 Wav Format",
+					"url": "https://archive.org/download/05._20201106/05._20201106_vbr.m3u",
+					"image": "https://archive.org/download/05._20201106/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.87 四大天王《歷年經典全紀錄》3CD合1 共48首金曲 Wav Format",
+					"url": "https://archive.org/download/four-kings-3cd/four-kings-3cd_vbr.m3u",
+					"image": "https://archive.org/download/four-kings-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.88 蔡琴經典 - 壹貳2CD共38首金曲（24K德國金碟版）Wav Format",
+					"url": "https://archive.org/download/tsai-chin-classics-one-two-2cd-with-38-golden-songs/tsai-chin-classics-one-two-2cd-with-38-golden-songs_vbr.m3u",
+					"image": "https://archive.org/download/tsai-chin-classics-one-two-2cd-with-38-golden-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.89《2012 譚詠麟 杜麗莎 Time After Time 演唱會3CD》Wav Format",
+					"url": "https://archive.org/download/time-after-time/time-after-time_vbr.m3u",
+					"image": "https://archive.org/download/time-after-time/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.90 左麟右李演唱會 2009 3CD Wav Format",
+					"url": "https://archive.org/download/zuo-lin-and-right-li-concert-2009/zuo-lin-and-right-li-concert-2009_vbr.m3u",
+					"image": "https://archive.org/download/zuo-lin-and-right-li-concert-2009/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.91 陳慧嫻 - 幾時再見演唱會2011 (When to See You Again Live Concert) Wav Format",
+					"url": "https://archive.org/download/when-to-see-you-again-live-concert/when-to-see-you-again-live-concert_vbr.m3u",
+					"image": "https://archive.org/download/when-to-see-you-again-live-concert/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.92 孫露《一路狂嗨車載DJ》3CD Wav Format",
+					"url": "https://archive.org/download/sun-lu-all-the-way-crazy-car-dj/sun-lu-all-the-way-crazy-car-dj_vbr.m3u",
+					"image": "https://archive.org/download/sun-lu-all-the-way-crazy-car-dj/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.93 王菲《2013 樂樂精選 K2HD (首批限量編號版)》Wav Format",
+					"url": "https://archive.org/download/faye-wong-2013-best-of-lele/faye-wong-2013-best-of-lele_vbr.m3u",
+					"image": "https://archive.org/download/faye-wong-2013-best-of-lele/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.94 盧冠廷-《Beyond Imagination (Deluxe) 豪華版雙CD追加LIVE現場》Wav Format",
+					"url": "https://archive.org/download/beyond-imagination-deluxe/beyond-imagination-deluxe_vbr.m3u",
+					"image": "https://archive.org/download/beyond-imagination-deluxe/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.25 Lobo - The Best Of Lobo (1993) MP3 FORMAT",
+					"url": "https://archive.org/download/the-best-of-lobo-1993/the-best-of-lobo-1993_vbr.m3u",
+					"image": "https://archive.org/download/the-best-of-lobo-1993/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.95 莫文蔚 - 如果沒有你 [引進版] Wav Format",
+					"url": "https://archive.org/download/karen-mok-without-you/karen-mok-without-you_vbr.m3u",
+					"image": "https://archive.org/download/karen-mok-without-you/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.96 勁歌金曲2 情歌王 新曲+精選 2CD（香港版）古巨基 2008/Wav Format",
+					"url": "https://archive.org/download/golden-song-2-love-song-king-gu-juji/golden-song-2-love-song-king-gu-juji_vbr.m3u",
+					"image": "https://archive.org/download/golden-song-2-love-song-king-gu-juji/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.97 古巨基.2005 - 勁歌.金曲 新曲+精選 (香港長盒版) Wav Format",
+					"url": "https://archive.org/download/gu-juji.-2005-strong-song.-golden-song/gu-juji.-2005-strong-song.-golden-song_vbr.m3u",
+					"image": "https://archive.org/download/gu-juji.-2005-strong-song.-golden-song/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.98 衛蘭-2010《Fairy Concert 2010》2CD Wav Format",
+					"url": "https://archive.org/download/janice-m-fairy-concert-2010/janice-m-fairy-concert-2010_vbr.m3u",
+					"image": "https://archive.org/download/janice-m-fairy-concert-2010/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.100 劉德華 - 經典珍藏輯 - 金曲70首 Wav Format",
+					"url": "https://archive.org/download/andy-lau-70-classic-collection/andy-lau-70-classic-collection_vbr.m3u",
+					"image": "https://archive.org/download/andy-lau-70-classic-collection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.101 《金耳朵3 震撼人聲》模擬之聲慢刻 CD - 立體聲 Wav Format",
+					"url": "https://archive.org/download/golden-ear-3-shocking-human-voice/golden-ear-3-shocking-human-voice_vbr.m3u",
+					"image": "https://archive.org/download/golden-ear-3-shocking-human-voice/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.99 衛蘭《Janice 3000 Day & Night Concert DSD》2CD Wav Format",
+					"url": "https://archive.org/download/janice-3000-day-night-concert/janice-3000-day-night-concert_vbr.m3u",
+					"image": "https://archive.org/download/janice-3000-day-night-concert/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.102 孫露(2014)《聲藏不露》[DTS] Wav Format",
+					"url": "https://archive.org/download/sun-lu-2014-is-hidden/sun-lu-2014-is-hidden_vbr.m3u",
+					"image": "https://archive.org/download/sun-lu-2014-is-hidden/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.22 金耳朵純音樂 Hidden Beauty - Wav Format",
+					"url": "https://archive.org/download/hidden-beauty/hidden-beauty_vbr.m3u",
+					"image": "https://archive.org/download/hidden-beauty/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.103 郭富城1998一變傾城演唱會98 2CD 引進版 Wav Format",
+					"url": "https://archive.org/download/aaron-kwok-concert-in-1998/aaron-kwok-concert-in-1998_vbr.m3u",
+					"image": "https://archive.org/download/aaron-kwok-concert-in-1998/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.104 容祖兒《1314容祖兒演唱會》3CD-39首金曲 Wav Format",
+					"url": "https://archive.org/download/1314-Joey-Yung-Concert-3CD/1314-Joey-Yung-Concert-3CD_vbr.m3u",
+					"image": "https://archive.org/download/1314-Joey-Yung-Concert-3CD/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.105 林憶蓮2004從611開始 3CD (精選金曲48首) Wav Format",
+					"url": "https://archive.org/download/lin-yilian-2004-from-611-3cd/lin-yilian-2004-from-611-3cd_vbr.m3u",
+					"image": "https://archive.org/download/lin-yilian-2004-from-611-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.106 陳潔麗 - 試音陳潔麗 Wav Format",
+					"url": "https://archive.org/download/audition-chen-jieli/audition-chen-jieli_vbr.m3u",
+					"image": "https://archive.org/download/audition-chen-jieli/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.107 陳慧琳.2004-Red新曲＋精選3CD Wav Format",
+					"url": "https://archive.org/download/kelly-chen.-2003-red-new-song-selected-3cd/kelly-chen.-2003-red-new-song-selected-3cd_vbr.m3u",
+					"image": "https://archive.org/download/kelly-chen.-2003-red-new-song-selected-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.109 夏韶聲 2012《Best Of Best》New Century K2HD [WAV+CUE]",
+					"url": "https://archive.org/download/danny-summer-2012-best-of-best-new-century-k2hd/danny-summer-2012-best-of-best-new-century-k2hd_vbr.m3u",
+					"image": "https://archive.org/download/danny-summer-2012-best-of-best-new-century-k2hd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.108 陳慧琳 -《紙醉金迷演唱會》【港版2CD】Wav Format",
+					"url": "https://archive.org/download/kelly-chen-zip-drunk-gold-fan-concert/kelly-chen-zip-drunk-gold-fan-concert_vbr.m3u",
+					"image": "https://archive.org/download/kelly-chen-zip-drunk-gold-fan-concert/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.112 Lily陳潔麗「1/2」2019 專輯的 CD (ARM 24KGOLD) Wav Format",
+					"url": "https://archive.org/download/a.111-lily12-cd-arm-24kgold-wav-format/a.111-lily12-cd-arm-24kgold-wav-format_vbr.m3u",
+					"image": "https://archive.org/download/a.111-lily12-cd-arm-24kgold-wav-format/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.111 古巨基《WE我們古巨基世界巡迴演唱會2018》FLAC + WAV FORMAT",
+					"url": "https://archive.org/download/we-our-leo-ku-world-tour-concert-2018/we-our-leo-ku-world-tour-concert-2018_vbr.m3u",
+					"image": "https://archive.org/download/we-our-leo-ku-world-tour-concert-2018/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.113 迪克牛仔 - 2012.迪克牛仔傳奇精選 (台首版 2CD) Flac Format",
+					"url": "https://archive.org/download/dick-cowboy-legend-collection-2cd/dick-cowboy-legend-collection-2cd_vbr.m3u",
+					"image": "https://archive.org/download/dick-cowboy-legend-collection-2cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.114 徐小鳳：1986年《金曲精選》Wav Format",
+					"url": "https://archive.org/download/xu-xiaofeng-the-best-of-golden-melody-in-1986/xu-xiaofeng-the-best-of-golden-melody-in-1986_vbr.m3u",
+					"image": "https://archive.org/download/xu-xiaofeng-the-best-of-golden-melody-in-1986/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.32 72首最強電影金曲《 經典電影金曲 Movie930 》4CD Wav Format",
+					"url": "https://archive.org/download/72-best-movie-golden-songs/72-best-movie-golden-songs_vbr.m3u",
+					"image": "https://archive.org/download/72-best-movie-golden-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.115 張學友 - Life Is Like A Dream Flac Format",
+					"url": "https://archive.org/download/life-is-like-a-dream/life-is-like-a-dream_vbr.m3u",
+					"image": "https://archive.org/download/life-is-like-a-dream/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.116 學友光年世界巡迴演唱會'07-香港站 (3CD) Flac Format",
+					"url": "https://archive.org/download/jacky-cheung-lightyear-world-tour/jacky-cheung-lightyear-world-tour_vbr.m3u",
+					"image": "https://archive.org/download/jacky-cheung-lightyear-world-tour/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.119 區瑞強 - 民歌味道1-4集（4CD） Wav Format",
+					"url": "https://archive.org/download/albert-au-taste-of-folk-songs-4cd/albert-au-taste-of-folk-songs-4cd_vbr.m3u",
+					"image": "https://archive.org/download/albert-au-taste-of-folk-songs-4cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.117 關淑怡 2006 All About Shirley 關淑怡 完全集 3CD Flac Format",
+					"url": "https://archive.org/download/2006-all-about-shirley/2006-all-about-shirley_vbr.m3u",
+					"image": "https://archive.org/download/2006-all-about-shirley/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.120 陳小春-算你狠 DSD Wav Format",
+					"url": "https://archive.org/download/chen-xiaochun-you-are-ruthless/chen-xiaochun-you-are-ruthless_vbr.m3u",
+					"image": "https://archive.org/download/chen-xiaochun-you-are-ruthless/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.118 關淑怡UNEXPECTED演唱會2008 (2CD)",
+					"url": "https://archive.org/download/shirley-kwan-in-concert-2008-live/shirley-kwan-in-concert-2008-live_vbr.m3u",
+					"image": "https://archive.org/download/shirley-kwan-in-concert-2008-live/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.121 蔡琴2000-閩南語十年精選[吉馬引進版][WAV整軌]",
+					"url": "https://archive.org/download/tsai-chin-2000-selection/tsai-chin-2000-selection_vbr.m3u",
+					"image": "https://archive.org/download/tsai-chin-2000-selection/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.41 Christmas with The Pops 1990 Wav Format",
+					"url": "https://archive.org/download/christmas-with-the-pops-1990/christmas-with-the-pops-1990_vbr.m3u",
+					"image": "https://archive.org/download/christmas-with-the-pops-1990/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.42 HiFi.Silent.Night 1999 Wav Format",
+					"url": "https://archive.org/download/hifi.silent.night-1999/hifi.silent.night-1999_vbr.m3u",
+					"image": "https://archive.org/download/hifi.silent.night-1999/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.45 Bandari 20th Anniversary Collection Wav Format",
+					"url": "https://archive.org/download/bandari-20th-anniversary-collection/bandari-20th-anniversary-collection_vbr.m3u",
+					"image": "https://archive.org/download/bandari-20th-anniversary-collection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.122 原聲大碟-《齊天周大聖之西游雙記》Wav Format",
+					"url": "https://archive.org/download/westward-journey-original-soundtrack/westward-journey-original-soundtrack_vbr.m3u",
+					"image": "https://archive.org/download/westward-journey-original-soundtrack/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.47 爵士精華示範碟 MFSL JAZZ SAMPLE 絕版發燒 24K天碟 Wav Format",
+					"url": "https://archive.org/download/mfsl-jazz-sample/mfsl-jazz-sample_vbr.m3u",
+					"image": "https://archive.org/download/mfsl-jazz-sample/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.123 劉美君-《劉美君》1986 Flac Format",
+					"url": "https://archive.org/download/prudence-liew-1986/prudence-liew-1986_vbr.m3u",
+					"image": "https://archive.org/download/prudence-liew-1986/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.124 陳奕迅-EASON最完整的極精選 2CD Wav Format",
+					"url": "https://archive.org/download/the-first-eleven-years/the-first-eleven-years_vbr.m3u",
+					"image": "https://archive.org/download/the-first-eleven-years/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.49 Monty Alexander - Harlem-Kingston Express Vol2- The River Rolls On (2014) FLAC FORMAT",
+					"url": "https://archive.org/download/03-concierto-de-aranjuez/03-concierto-de-aranjuez_vbr.m3u",
+					"image": "https://archive.org/download/03-concierto-de-aranjuez/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.50 Norah Jones - Pick Me Up Off the Floor - 2020 - Flac Format",
+					"url": "https://archive.org/download/pick-me-up-off-the-floor/pick-me-up-off-the-floor_vbr.m3u",
+					"image": "https://archive.org/download/pick-me-up-off-the-floor/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.51 Jessy J - True Love (2009) [Smooth Jazz] Flac Format",
+					"url": "https://archive.org/download/jessy-j-true-love/jessy-j-true-love_vbr.m3u",
+					"image": "https://archive.org/download/jessy-j-true-love/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.53 Monty Alexander – Calypso Blue: The Songs Of Nat King Cole (2008)",
+					"url": "https://archive.org/download/the-songs-of-nat-king-cole/the-songs-of-nat-king-cole_vbr.m3u",
+					"image": "https://archive.org/download/the-songs-of-nat-king-cole/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.125 張學友 2010-PRIVATE CORNER 迷你音樂會 HQCD 2CD [日本版] Wav Format",
+					"url": "https://archive.org/download/2010-private-corner/2010-private-corner_vbr.m3u",
+					"image": "https://archive.org/download/2010-private-corner/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.126 張學友 2010 Private Corner (香港版 ) Wav Format",
+					"url": "https://archive.org/download/jacky-cheung-2010-private-corner-hong-kong-version/jacky-cheung-2010-private-corner-hong-kong-version_vbr.m3u",
+					"image": "https://archive.org/download/jacky-cheung-2010-private-corner-hong-kong-version/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.127 張學友《黃金典藏版K2HD》[無損WAV+CUE]",
+					"url": "https://archive.org/download/jacky-cheung-gold-collection-k2hd/jacky-cheung-gold-collection-k2hd_vbr.m3u",
+					"image": "https://archive.org/download/jacky-cheung-gold-collection-k2hd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.128 鄭秀文 (Sammi Cheng) #FOLLOWMi 2019 鄭秀文世界巡迴演唱會 (Live) FLAC FORMAT",
+					"url": "https://archive.org/download/01-live/01-live_vbr.m3u",
+					"image": "https://archive.org/download/01-live/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.129 爵士女伶王韵壹《被遗忘的时光HQCD》[WAV+CUE]",
+					"url": "https://archive.org/download/jazz-actress-wang-yunyi/jazz-actress-wang-yunyi_vbr.m3u",
+					"image": "https://archive.org/download/jazz-actress-wang-yunyi/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.54 【聖誕特輯】巨星合輯《下雪吧》 2011 [FLAC+CUE/整軌]",
+					"url": "https://archive.org/download/02.-little-drummer-boy/02.-little-drummer-boy_vbr.m3u",
+					"image": "https://archive.org/download/02.-little-drummer-boy/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.130 中國好歌曲【終極盛典】5CD WAV FORMAT",
+					"url": "https://archive.org/download/chinese-good-songs/chinese-good-songs_vbr.m3u",
+					"image": "https://archive.org/download/chinese-good-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.131 許美靜 - 靜聽精彩十三首 Wav Format",
+					"url": "https://archive.org/download/xu-meijing-thirteen-wonderful-songs/xu-meijing-thirteen-wonderful-songs_vbr.m3u",
+					"image": "https://archive.org/download/xu-meijing-thirteen-wonderful-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.58 Buena Vista Social Club/Ibrahim Ferrer – Mi Sueño Flac Format",
+					"url": "https://archive.org/download/08.-quiereme-mucho/08.-quiereme-mucho_vbr.m3u",
+					"image": "https://archive.org/download/08.-quiereme-mucho/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.59 Santa Esmeralda - Don't Let Me Be Misunderstood (1977)",
+					"url": "https://archive.org/download/santa-esmeralda-dont-let-me-be-misunderstood/santa-esmeralda-dont-let-me-be-misunderstood_vbr.m3u",
+					"image": "https://archive.org/download/santa-esmeralda-dont-let-me-be-misunderstood/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.132 任賢齊-心太軟專輯 WAV FORMAT",
+					"url": "https://archive.org/download/ren-xianqi-heart-too-soft-album/ren-xianqi-heart-too-soft-album_vbr.m3u",
+					"image": "https://archive.org/download/ren-xianqi-heart-too-soft-album/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.133 任賢齊[愛像太平洋台首版]專輯 WAV FORMAT",
+					"url": "https://archive.org/download/love-is-like-the-pacific/love-is-like-the-pacific_vbr.m3u",
+					"image": "https://archive.org/download/love-is-like-the-pacific/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.134 任賢齊《情義 新歌+精選光耀全紀錄》2CD (WAV FORMAT)",
+					"url": "https://archive.org/download/ren-xianqi/ren-xianqi_vbr.m3u",
+					"image": "https://archive.org/download/ren-xianqi/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.62 至尊發燒女聲 Audiophile Vocal",
+					"url": "https://archive.org/download/audiophile-vocal/audiophile-vocal_vbr.m3u",
+					"image": "https://archive.org/download/audiophile-vocal/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.135 粵語經典歌曲精選大全200首",
+					"url": "https://archive.org/download/cantonese-classics-200/cantonese-classics-200_vbr.m3u",
+					"image": "https://archive.org/download/cantonese-classics-200/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.64 Various Artists - Best Audiophile Vocal",
+					"url": "https://archive.org/download/best-audiophile-vocal-2014/best-audiophile-vocal-2014_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-vocal-2014/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.136 群星.賀歲金曲.喜上加喜",
+					"url": "https://archive.org/download/new-years-golden-melody/new-years-golden-melody_vbr.m3u",
+					"image": "https://archive.org/download/new-years-golden-melody/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.137 劉鳳屏 -《恭喜發財》",
+					"url": "https://archive.org/download/congratulations_202101/congratulations_202101_vbr.m3u",
+					"image": "https://archive.org/download/congratulations_202101/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.138《伊豆的舞女》2018十大發燒唱片年度優秀聲樂專輯獎",
+					"url": "https://archive.org/download/the-dancing-girl-of-izu/the-dancing-girl-of-izu_vbr.m3u",
+					"image": "https://archive.org/download/the-dancing-girl-of-izu/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.139 縱貫線 - 精選珍藏 2015 (3CD) 金曲珍藏42首",
+					"url": "https://archive.org/download/longitudinal-line-selected-collection/longitudinal-line-selected-collection_vbr.m3u",
+					"image": "https://archive.org/download/longitudinal-line-selected-collection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.141 縱貫線 - 2010 - 12.Live In Taipei 出發·終點站 (4CD) 金曲珍藏60首",
+					"url": "https://archive.org/download/2010-12.live-in-taipei/2010-12.live-in-taipei_vbr.m3u",
+					"image": "https://archive.org/download/2010-12.live-in-taipei/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.151 國語經典情歌《被遺忘的時光1+2》4CD(台灣版)",
+					"url": "https://archive.org/download/mandarin-classic-love-song/mandarin-classic-love-song_vbr.m3u",
+					"image": "https://archive.org/download/mandarin-classic-love-song/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.143 縱貫線 - 四個男人 . 四把吉他 (2CD) Flac Format",
+					"url": "https://archive.org/download/four-men-four-guitars/four-men-four-guitars_vbr.m3u",
+					"image": "https://archive.org/download/four-men-four-guitars/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.144 縱貫線 - 南下專線+北上列車《全線通車》2CD",
+					"url": "https://archive.org/download/open-to-traffic/open-to-traffic_vbr.m3u",
+					"image": "https://archive.org/download/open-to-traffic/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.145 縱貫線.亡命之徒 2CD FLAT",
+					"url": "https://archive.org/download/Longitudinal-line-Desperado/Longitudinal-line-Desperado_vbr.m3u",
+					"image": "https://archive.org/download/Longitudinal-line-Desperado/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.146 李宗盛潤聲文化24K金碟限量珍藏版《李宗盛》2CD",
+					"url": "https://archive.org/download/li-zongsheng-popular-le-sheng/li-zongsheng-popular-le-sheng_vbr.m3u",
+					"image": "https://archive.org/download/li-zongsheng-popular-le-sheng/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.147 羅大佑《音樂教父-羅大佑 2CD》24K金碟限量珍藏版",
+					"url": "https://archive.org/download/27._20210107/27._20210107_vbr.m3u",
+					"image": "https://archive.org/download/27._20210107/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.142 周華健 & 李宗盛 - 男人三十 2CD (生活篇+感情篇)",
+					"url": "https://archive.org/download/man-thirty/man-thirty_vbr.m3u",
+					"image": "https://archive.org/download/man-thirty/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.140 縱貫線·縱貫天下·3CD ·金曲珍藏55首",
+					"url": "https://archive.org/download/traverse-the-world/traverse-the-world_vbr.m3u",
+					"image": "https://archive.org/download/traverse-the-world/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.149 林憶蓮 - 不必在乎我是誰 [香港復黑版]",
+					"url": "https://archive.org/download/sandy-lam-dont-care-who-i-am/sandy-lam-dont-care-who-i-am_vbr.m3u",
+					"image": "https://archive.org/download/sandy-lam-dont-care-who-i-am/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.148 李宗盛 「既然青春留不住-還是做個大叔好」演唱會巡迴影音紀錄 LIVE",
+					"url": "https://archive.org/download/li-zongsheng-2016-concert/li-zongsheng-2016-concert_vbr.m3u",
+					"image": "https://archive.org/download/li-zongsheng-2016-concert/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.150 林憶蓮演唱會 MMXI 2012 Wav Format",
+					"url": "https://archive.org/download/sandy-lam-concert-mmxi-2012/sandy-lam-concert-mmxi-2012_vbr.m3u",
+					"image": "https://archive.org/download/sandy-lam-concert-mmxi-2012/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.152 粵語人聲測試天碟《六大粵語HIFI天后》Wav Format",
+					"url": "https://archive.org/download/six-cantonese-hifi-queens/six-cantonese-hifi-queens_vbr.m3u",
+					"image": "https://archive.org/download/six-cantonese-hifi-queens/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.153 群星–黃偉文作品展.演唱會(Concert YY-2012) 6CD",
+					"url": "https://archive.org/download/concert-yy-2012/concert-yy-2012_vbr.m3u",
+					"image": "https://archive.org/download/concert-yy-2012/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.70 【情調沙發】VA - 2009 - The Passion Begins Tonight (FLAC)",
+					"url": "https://archive.org/download/the-passion-begins-tonight/the-passion-begins-tonight_vbr.m3u",
+					"image": "https://archive.org/download/the-passion-begins-tonight/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.154 楊坤全新專輯2014《今夜二十歲》",
+					"url": "https://archive.org/download/twenty-years-old-tonight/twenty-years-old-tonight_vbr.m3u",
+					"image": "https://archive.org/download/twenty-years-old-tonight/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.155 楊坤《DISCO》",
+					"url": "https://archive.org/download/09._20210119/09._20210119_vbr.m3u",
+					"image": "https://archive.org/download/09._20210119/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.156 （28首香港影視巨星賀年金曲）",
+					"url": "https://archive.org/download/new-year-golden-melody/new-year-golden-melody_vbr.m3u",
+					"image": "https://archive.org/download/new-year-golden-melody/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.71 Paul Rodgers - Free Spirit (Live) (2018)",
+					"url": "https://archive.org/download/paul-rodgers-free-spirit/paul-rodgers-free-spirit_vbr.m3u",
+					"image": "https://archive.org/download/paul-rodgers-free-spirit/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.157 鮑比達與陳潔麗",
+					"url": "https://archive.org/download/bobby-da-and-chen-jieli/bobby-da-and-chen-jieli_vbr.m3u",
+					"image": "https://archive.org/download/bobby-da-and-chen-jieli/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.158 姜育恆 - 往事回味精選 - 2CD",
+					"url": "https://archive.org/download/reminiscence-of-the-past_202101/reminiscence-of-the-past_202101_vbr.m3u",
+					"image": "https://archive.org/download/reminiscence-of-the-past_202101/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.159 徐雯 - 十億掌聲 - 5CD珍藏專輯（Vol.1-5）",
+					"url": "https://archive.org/download/xu-wen-one-billion-applause/xu-wen-one-billion-applause_vbr.m3u",
+					"image": "https://archive.org/download/xu-wen-one-billion-applause/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.160 金池 - 心醉了",
+					"url": "https://archive.org/download/jin-chi-drunk/jin-chi-drunk_vbr.m3u",
+					"image": "https://archive.org/download/jin-chi-drunk/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.161 曼麗《女人三十》4CD 珍藏專輯（Vol.1 - 4）",
+					"url": "https://archive.org/download/Manli-Thirty-Women-4CD/Manli-Thirty-Women-4CD_vbr.m3u",
+					"image": "https://archive.org/download/Manli-Thirty-Women-4CD/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.73 The Best Jazz Audiophile Recommended Collection, Vol.1-5",
+					"url": "https://archive.org/download/the-best-jazz-audiophile-recommended-collection-vol.1-5/the-best-jazz-audiophile-recommended-collection-vol.1-5_vbr.m3u",
+					"image": "https://archive.org/download/the-best-jazz-audiophile-recommended-collection-vol.1-5/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.23 《 The Super Extended Resolution Sound of TBM 》Wav Format",
+					"url": "https://archive.org/download/tbm-three-blind-mice/tbm-three-blind-mice_vbr.m3u",
+					"image": "https://archive.org/download/tbm-three-blind-mice/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.24 The Famous Sound of Three Blind Mice Vol.1",
+					"url": "https://archive.org/download/three-blind-mice-vol.1/three-blind-mice-vol.1_vbr.m3u",
+					"image": "https://archive.org/download/three-blind-mice-vol.1/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.25 The Famous Sound of Three Blind Mice Vol.2",
+					"url": "https://archive.org/download/three-blind-mice-vol.2/three-blind-mice-vol.2_vbr.m3u",
+					"image": "https://archive.org/download/three-blind-mice-vol.2/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.26 The Famous Sound of Three Blind Mice Vol.3",
+					"url": "https://archive.org/download/three-blind-mice-vol.3/three-blind-mice-vol.3_vbr.m3u",
+					"image": "https://archive.org/download/three-blind-mice-vol.3/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.74 Lonnie Johnson - Another Night To Cry (2018)",
+					"url": "https://archive.org/download/lonnie-johnson-another-night-to-cry-2018/lonnie-johnson-another-night-to-cry-2018_vbr.m3u",
+					"image": "https://archive.org/download/lonnie-johnson-another-night-to-cry-2018/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.27 三盲鼠之聲Three blind mice 24K金御碟",
+					"url": "https://archive.org/download/three-blind-mice-24k/three-blind-mice-24k_vbr.m3u",
+					"image": "https://archive.org/download/three-blind-mice-24k/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.28 FIM SACD 062 山本剛爵士三重奏 - Misty.迷霧 (SACD)",
+					"url": "https://archive.org/download/fim-sacd-062_202101/fim-sacd-062_202101_vbr.m3u",
+					"image": "https://archive.org/download/fim-sacd-062_202101/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.75 Best Audiophile Male Voices Vol.1",
+					"url": "https://archive.org/download/best-audiophile-male-voices-vol.1/best-audiophile-male-voices-vol.1_vbr.m3u",
+					"image": "https://archive.org/download/best-audiophile-male-voices-vol.1/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.162 Manly-Ben Passionate 曼裡-儂本多情 DSD",
+					"url": "https://archive.org/download/manly-ben-passionate-dsd/manly-ben-passionate-dsd_vbr.m3u",
+					"image": "https://archive.org/download/manly-ben-passionate-dsd/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.29 山本剛爵士三重奏 - 午夜甜心 - Tsuyoshi Yamamoto Trio - Midnight Sugar",
+					"url": "https://archive.org/download/tsuyoshi-yamamoto-trio-midnight-sugar/tsuyoshi-yamamoto-trio-midnight-sugar_vbr.m3u",
+					"image": "https://archive.org/download/tsuyoshi-yamamoto-trio-midnight-sugar/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.163 譚艷 2013《試音譚艷》",
+					"url": "https://archive.org/download/audition-tan-yan/audition-tan-yan_vbr.m3u",
+					"image": "https://archive.org/download/audition-tan-yan/__ia_thumb.jpg"
+				},
+				{
+					"name": "C.30 FIM SACD 040 山本剛-西城秋色《Autumn in Seattle》",
+					"url": "https://archive.org/download/autumn-in-seattle/autumn-in-seattle_vbr.m3u",
+					"image": "https://archive.org/download/autumn-in-seattle/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.165 重回巫啟賢演唱會2CD [FLAC分軌] 2014",
+					"url": "https://archive.org/download/back-to-innocence_202102/back-to-innocence_202102_vbr.m3u",
+					"image": "https://archive.org/download/back-to-innocence_202102/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.166 巫啟賢 - 心酸的情歌 - 1994（粵語專輯）",
+					"url": "https://archive.org/download/wu-qixian-sad-love-song/wu-qixian-sad-love-song_vbr.m3u",
+					"image": "https://archive.org/download/wu-qixian-sad-love-song/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.167 巫啟賢《好經典》2009",
+					"url": "https://archive.org/download/Wu-Qixian-Good-Classics/Wu-Qixian-Good-Classics_vbr.m3u",
+					"image": "https://archive.org/download/Wu-Qixian-Good-Classics/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.168 巫啟賢 - 因為你.新曲+精選",
+					"url": "https://archive.org/download/wu-qixian-new-best/wu-qixian-new-best_vbr.m3u",
+					"image": "https://archive.org/download/wu-qixian-new-best/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.169 巫啟賢 - ERIC MOO - 太傻精選（成名作）1994",
+					"url": "https://archive.org/download/ERIC-MOO-Too-silly-selection/ERIC-MOO-Too-silly-selection_vbr.m3u",
+					"image": "https://archive.org/download/ERIC-MOO-Too-silly-selection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.170 巫啟賢1996《風中有你》粵語專輯",
+					"url": "https://archive.org/download/Eric-Moo-has-you-in-the-wind/Eric-Moo-has-you-in-the-wind_vbr.m3u",
+					"image": "https://archive.org/download/Eric-Moo-has-you-in-the-wind/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.171 我是歌手第三季 第7期 2015年02月13日",
+					"url": "https://archive.org/download/i-am-a-singer-season-3/i-am-a-singer-season-3_vbr.m3u",
+					"image": "https://archive.org/download/i-am-a-singer-season-3/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.172 古巨基 - 我還是你的 [情歌王]",
+					"url": "https://archive.org/download/leo-ku-im-still-your-love-song-king/leo-ku-im-still-your-love-song-king_vbr.m3u",
+					"image": "https://archive.org/download/leo-ku-im-still-your-love-song-king/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.173 古巨基 Eye Fever 演唱會 2009",
+					"url": "https://archive.org/download/leo-ku-eye-fever-concert/leo-ku-eye-fever-concert_vbr.m3u",
+					"image": "https://archive.org/download/leo-ku-eye-fever-concert/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.174 群星《我是歌手第三季.第1-6期 》6CD合集 (Live版)",
+					"url": "https://archive.org/download/im-a-singer-season-3-issue-1-6/im-a-singer-season-3-issue-1-6_vbr.m3u",
+					"image": "https://archive.org/download/im-a-singer-season-3-issue-1-6/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.175《蒙面唱將猜猜猜第一季》第1-11期歌曲全集.FLAC",
+					"url": "https://archive.org/download/masked-singer-will-guess-the-first-season/masked-singer-will-guess-the-first-season_vbr.m3u",
+					"image": "https://archive.org/download/masked-singer-will-guess-the-first-season/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.176 《歌手2017》第一季.第一期至十四期：Diva 的戰爭",
+					"url": "https://archive.org/download/singer-2017/singer-2017_vbr.m3u",
+					"image": "https://archive.org/download/singer-2017/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.177 群星-寶麗金真開心精選.4CD-VOL.1-4",
+					"url": "https://archive.org/download/polaroid-really-happy-collection-4cd/polaroid-really-happy-collection-4cd_vbr.m3u",
+					"image": "https://archive.org/download/polaroid-really-happy-collection-4cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.178 歌手 -《歌手2018》第2季全集1-14期 FLAC(無損格式)",
+					"url": "https://archive.org/download/singer-2018-complete-episode.1-14/singer-2018-complete-episode.1-14_vbr.m3u",
+					"image": "https://archive.org/download/singer-2018-complete-episode.1-14/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.179 A-Lin《罪惡感》 Hi-Res 立體聲FLAC分軌 96kHz24bit",
+					"url": "https://archive.org/download/A-Lin-Guilty-Hi-Res/A-Lin-Guilty-Hi-Res_vbr.m3u",
+					"image": "https://archive.org/download/A-Lin-Guilty-Hi-Res/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.180 A-Lin (黃麗玲) - A-Lin原聲帶 2019",
+					"url": "https://archive.org/download/a-lin-original-soundtrack-2019/a-lin-original-soundtrack-2019_vbr.m3u",
+					"image": "https://archive.org/download/a-lin-original-soundtrack-2019/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.181 李幸倪 (Gin Lee) – 浮世繪 (香港版) (2019)",
+					"url": "https://archive.org/download/gin-lee-ukiyoe/gin-lee-ukiyoe_vbr.m3u",
+					"image": "https://archive.org/download/gin-lee-ukiyoe/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.182 A-Lin 黃麗玲 - 精選集2CD - Everlasting.Best and More.24bit 48khz",
+					"url": "https://archive.org/download/a-lin.-everlasting.best-and-more/a-lin.-everlasting.best-and-more_vbr.m3u",
+					"image": "https://archive.org/download/a-lin.-everlasting.best-and-more/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.183 A-Lin《Love Songs 出道十周年 情歌精選3CD》2016.8.9 台版",
+					"url": "https://archive.org/download/a-lin-love-songs/a-lin-love-songs_vbr.m3u",
+					"image": "https://archive.org/download/a-lin-love-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.184 群星(2018)《100聽不厭 CD1》",
+					"url": "https://archive.org/download/100-never-tire-of-listening-cd.1/100-never-tire-of-listening-cd.1_vbr.m3u",
+					"image": "https://archive.org/download/100-never-tire-of-listening-cd.1/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.185 群星(2018)《100聽不厭 CD2》",
+					"url": "https://archive.org/download/100-never-tire-of-listening-cd2/100-never-tire-of-listening-cd2_vbr.m3u",
+					"image": "https://archive.org/download/100-never-tire-of-listening-cd2/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.186 群星(2018)《100聽不厭(CD3)》",
+					"url": "https://archive.org/download/100-to-listen-to-cd3/100-to-listen-to-cd3_vbr.m3u",
+					"image": "https://archive.org/download/100-to-listen-to-cd3/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.187 群星(2018)《100聽不厭(CD4)》",
+					"url": "https://archive.org/download/100-to-listen-to-cd4/100-to-listen-to-cd4_vbr.m3u",
+					"image": "https://archive.org/download/100-to-listen-to-cd4/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.188 群星(2018)《100聽不厭(CD5)[粵]》",
+					"url": "https://archive.org/download/100-never-tire-of-listening-cd.5/100-never-tire-of-listening-cd.5_vbr.m3u",
+					"image": "https://archive.org/download/100-never-tire-of-listening-cd.5/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.189 群星(2018)《100聽不厭(CD6)》",
+					"url": "https://archive.org/download/100-never-tire-of-listening-cd.6/100-never-tire-of-listening-cd.6_vbr.m3u",
+					"image": "https://archive.org/download/100-never-tire-of-listening-cd.6/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.190 群星(2018)《100聽不厭(CD7)》",
+					"url": "https://archive.org/download/100-never-tire-of-listening-cd.7/100-never-tire-of-listening-cd.7_vbr.m3u",
+					"image": "https://archive.org/download/100-never-tire-of-listening-cd.7/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.191 群星(2018)《100聽不厭(CD8)》",
+					"url": "https://archive.org/download/100-never-tire-of-listening-cd.8/100-never-tire-of-listening-cd.8_vbr.m3u",
+					"image": "https://archive.org/download/100-never-tire-of-listening-cd.8/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.76 Greatest Hit Best Audiophile 2CD (30周年白金紀念版)",
+					"url": "https://archive.org/download/31.-good-ole-boys-like-me/31.-good-ole-boys-like-me_vbr.m3u",
+					"image": "https://archive.org/download/31.-good-ole-boys-like-me/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.217 鐘明秋.是時候.頭版限量HQCD.正版原抓WAV分軌",
+					"url": "https://archive.org/download/its-time-for-zhong-mingqiu-first-edition-limited-hqcd/its-time-for-zhong-mingqiu-first-edition-limited-hqcd_vbr.m3u",
+					"image": "https://archive.org/download/its-time-for-zhong-mingqiu-first-edition-limited-hqcd/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.78 24K德國HD金碟《歷屆奧斯卡獲獎金曲》3CD",
+					"url": "https://archive.org/download/previous-oscar-winning-golden-songs/previous-oscar-winning-golden-songs_vbr.m3u",
+					"image": "https://archive.org/download/previous-oscar-winning-golden-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.79 歐美金唱盤.經典英文老歌.8CD合集《專輯珍藏128首金曲》",
+					"url": "https://archive.org/download/classic-english-old-songs-8cd-collection/classic-english-old-songs-8cd-collection_vbr.m3u",
+					"image": "https://archive.org/download/classic-english-old-songs-8cd-collection/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.218 許冠傑光榮引退匯群星",
+					"url": "https://archive.org/download/sam-hui-retires-from-hui-qunxing_202103/sam-hui-retires-from-hui-qunxing_202103_vbr.m3u",
+					"image": "https://archive.org/download/sam-hui-retires-from-hui-qunxing_202103/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.219 趙學而.1997-尋人",
+					"url": "https://archive.org/download/zhao-xueer.-1997-looking-for-people/zhao-xueer.-1997-looking-for-people_vbr.m3u",
+					"image": "https://archive.org/download/zhao-xueer.-1997-looking-for-people/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.221 劉德麗.少女的祈禱.WAV+CUE",
+					"url": "https://archive.org/download/liu-deli-girls-prayer/liu-deli-girls-prayer_vbr.m3u",
+					"image": "https://archive.org/download/liu-deli-girls-prayer/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.220 劉德麗《孤單的心痛A2HD4+HQCD》",
+					"url": "https://archive.org/download/liu-deli-lonely-heartache_202103/liu-deli-lonely-heartache_202103_vbr.m3u",
+					"image": "https://archive.org/download/liu-deli-lonely-heartache_202103/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.81 The Essential R. Kelly Flac Format",
+					"url": "https://archive.org/download/The-Essential-R-Kelly/The-Essential-R-Kelly_vbr.m3u",
+					"image": "https://archive.org/download/The-Essential-R-Kelly/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.223 周潤發 - 舊情人 + 12分十分寸",
+					"url": "https://archive.org/download/chow-yun-fat-old-lover/chow-yun-fat-old-lover_vbr.m3u",
+					"image": "https://archive.org/download/chow-yun-fat-old-lover/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.224 周華健《聽健-16首廣東精選》港版 WAV+CUE",
+					"url": "https://archive.org/download/zhou-huajian-tingjian-16-best-cantonese-songs/zhou-huajian-tingjian-16-best-cantonese-songs_vbr.m3u",
+					"image": "https://archive.org/download/zhou-huajian-tingjian-16-best-cantonese-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.225 周華健.花旦",
+					"url": "https://archive.org/download/zhou-huajian-hua-dan/zhou-huajian-hua-dan_vbr.m3u",
+					"image": "https://archive.org/download/zhou-huajian-hua-dan/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.226 A-Lin 黃麗玲 - 寂寞不痛",
+					"url": "https://archive.org/download/a-lin-lonely-is-not-painful/a-lin-lonely-is-not-painful_vbr.m3u",
+					"image": "https://archive.org/download/a-lin-lonely-is-not-painful/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.227 群星-蒙面歌王爭霸戰.2017.WAV-DTS-2CD",
+					"url": "https://archive.org/download/the-king-of-mask-singer-battle-for-hegemony-2cd/the-king-of-mask-singer-battle-for-hegemony-2cd_vbr.m3u",
+					"image": "https://archive.org/download/the-king-of-mask-singer-battle-for-hegemony-2cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.228 歌手.顛峰之夜總決賽 2018 - 3CD",
+					"url": "https://archive.org/download/the-peak-night-finals-2018-3cd/the-peak-night-finals-2018-3cd_vbr.m3u",
+					"image": "https://archive.org/download/the-peak-night-finals-2018-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.96 世界巨星34首情歌精選《LOVE TOGETHER》2CD",
+					"url": "https://archive.org/download/LOVE-TOGETHER-2CD/LOVE-TOGETHER-2CD_vbr.m3u",
+					"image": "https://archive.org/download/LOVE-TOGETHER-2CD/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.230 2018群星《108首.愛·回憶》新曲+精選6CD",
+					"url": "https://archive.org/download/108-Love-Memories-6CD/108-Love-Memories-6CD_vbr.m3u",
+					"image": "https://archive.org/download/108-Love-Memories-6CD/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.231 王琪《試音王琪 純銀 CD》",
+					"url": "https://archive.org/download/03._20210427/03._20210427_vbr.m3u",
+					"image": "https://archive.org/download/03._20210427/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.232 陳亦迅 - 十面埋伏",
+					"url": "https://archive.org/download/eason-chen-ambush-on-all-sides/eason-chen-ambush-on-all-sides_vbr.m3u",
+					"image": "https://archive.org/download/eason-chen-ambush-on-all-sides/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.233 辛曉琪2003精選 (滾石香港黃金十年系列)",
+					"url": "https://archive.org/download/best-of-xin-xiaoqi-2003/best-of-xin-xiaoqi-2003_vbr.m3u",
+					"image": "https://archive.org/download/best-of-xin-xiaoqi-2003/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.234 陳潔儀 - 心動（2CD）",
+					"url": "https://archive.org/download/kit-chan-heartbeat-2cd/kit-chan-heartbeat-2cd_vbr.m3u",
+					"image": "https://archive.org/download/kit-chan-heartbeat-2cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "B.95 Memories of Love 2CD",
+					"url": "https://archive.org/download/memories-of-love-2cd_202104/memories-of-love-2cd_202104_vbr.m3u",
+					"image": "https://archive.org/download/memories-of-love-2cd_202104/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.235 王菲《心驚膽戰》HDCD",
+					"url": "https://archive.org/download/faye-wong-frightened-hdcd/faye-wong-frightened-hdcd_vbr.m3u",
+					"image": "https://archive.org/download/faye-wong-frightened-hdcd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.236 鄧紫棋 2015《百變天后》3CD",
+					"url": "https://archive.org/download/deng-ziqi-2015-queen-of-change-3cd/deng-ziqi-2015-queen-of-change-3cd_vbr.m3u",
+					"image": "https://archive.org/download/deng-ziqi-2015-queen-of-change-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.237 孫艷 (2018) 藍玫瑰孫艷",
+					"url": "https://archive.org/download/blue-rose-sun-yan-2018/blue-rose-sun-yan-2018_vbr.m3u",
+					"image": "https://archive.org/download/blue-rose-sun-yan-2018/__ia_thumb.jpg"
+				},
+				{
+					"name": "A.239 鄧麗君・Top Ten・英語編",
+					"url": "https://archive.org/download/teresa-tengtop-ten/teresa-tengtop-ten_vbr.m3u",
+					"image": "https://archive.org/download/teresa-tengtop-ten/__ia_thumb.jpg"
+				},
+				{
+					"name": "Allan Taylor・Hotels & Dreamers",
+					"url": "https://archive.org/download/allan-taylor-hotels-dreamers/allan-taylor-hotels-dreamers_vbr.m3u",
+					"image": "https://archive.org/download/allan-taylor-hotels-dreamers/__ia_thumb.jpg"
+				},
+				{
+					"name": "VOL.01.藍嵐專輯 (壹) 藍嵐的聲音・人聲與鋼琴的對話1 (HQCD) 2010",
+					"url": "https://archive.org/download/vol.01.lan-lans-voice/vol.01.lan-lans-voice_vbr.m3u",
+					"image": "https://archive.org/download/vol.01.lan-lans-voice/__ia_thumb.jpg"
+				},
+				{
+					"name": "VOL.02.藍嵐專輯 (貳) 藍嵐的聲音・砂淚・人聲與鋼琴的對話2 (HQCD) 2011",
+					"url": "https://archive.org/download/Lan-Lan-Sand-Tears/Lan-Lan-Sand-Tears_vbr.m3u",
+					"image": "https://archive.org/download/Lan-Lan-Sand-Tears/__ia_thumb.jpg"
+				},
+				{
+					"name": "VOL.03.藍嵐專輯 (叄) 再聽藍嵐3・沒那麼簡單的聲音 (HQCD) 2012",
+					"url": "https://archive.org/download/Lan-Lan-Not-So-Simple-Sound/Lan-Lan-Not-So-Simple-Sound_vbr.m3u",
+					"image": "https://archive.org/download/Lan-Lan-Not-So-Simple-Sound/__ia_thumb.jpg"
+				},
+				{
+					"name": "VOL.04.藍嵐專輯 (肆) 聽海 (HQCD) 2014",
+					"url": "https://archive.org/download/Lan-Lan-Album-Listening-to-the-Sea/Lan-Lan-Album-Listening-to-the-Sea_vbr.m3u",
+					"image": "https://archive.org/download/Lan-Lan-Album-Listening-to-the-Sea/__ia_thumb.jpg"
+				},
+				{
+					"name": "VOL.05.藍嵐專輯 (伍) 天空・人聲與鋼琴的對話 (HQCD) 2016",
+					"url": "https://archive.org/download/Lan-Lan-Album-Dialogue-between-Vocal-and-Piano-Sky/Lan-Lan-Album-Dialogue-between-Vocal-and-Piano-Sky_vbr.m3u",
+					"image": "https://archive.org/download/Lan-Lan-Album-Dialogue-between-Vocal-and-Piano-Sky/__ia_thumb.jpg"
+				},
+				{
+					"name": "VOL.06.藍嵐專輯 (陸) 忘不了的經典・純銀 (HQCD) 2019",
+					"url": "https://archive.org/download/Lan-Lan-Unforgettable-Classic-Pure-Silver-CD/Lan-Lan-Unforgettable-Classic-Pure-Silver-CD_vbr.m3u",
+					"image": "https://archive.org/download/Lan-Lan-Unforgettable-Classic-Pure-Silver-CD/__ia_thumb.jpg"
+				},
+				{
+					"name": "粵曲精選・十大紅伶 (1989) 金裝小曲 (天龍虛字)",
+					"url": "https://archive.org/download/Top-Ten-Red-Actors-Tianlong-Xu-Zi/Top-Ten-Red-Actors-Tianlong-Xu-Zi_vbr.m3u",
+					"image": "https://archive.org/download/Top-Ten-Red-Actors-Tianlong-Xu-Zi/__ia_thumb.jpg"
+				},
+				{
+					"name": "Chantal Chamberland - Temptation（香朵-誘惑）",
+					"url": "https://archive.org/download/temptation_20210718/temptation_20210718_vbr.m3u",
+					"image": "https://archive.org/download/temptation_20210718/__ia_thumb.jpg"
+				},
+				{
+					"name": "Various Artists《Erotic Lounge VOL.1》2003 (2CD)",
+					"url": "https://archive.org/download/erotic-lounge-vol.1/erotic-lounge-vol.1_vbr.m3u",
+					"image": "https://archive.org/download/erotic-lounge-vol.1/__ia_thumb.jpg"
+				},
+				{
+					"name": "Various Artists《Erotic Lounge VOL.2》2004 (2CD)",
+					"url": "https://archive.org/download/erotic-lounge-vol.2/erotic-lounge-vol.2_vbr.m3u",
+					"image": "https://archive.org/download/erotic-lounge-vol.2/__ia_thumb.jpg"
+				},
+				{
+					"name": "Jolie Chan 陳逸璇《Tasting》2021",
+					"url": "https://archive.org/download/jolie-chan-Tasting/jolie-chan-Tasting_vbr.m3u",
+					"image": "https://archive.org/download/jolie-chan-Tasting/__ia_thumb.jpg"
+				},
+				{
+					"name": "群星《NISSAN·尼桑中文發燒試音用WIZOR+SRS》音色撩人",
+					"url": "https://archive.org/download/NISSAN-WIZOR-SRS/NISSAN-WIZOR-SRS_vbr.m3u",
+					"image": "https://archive.org/download/NISSAN-WIZOR-SRS/__ia_thumb.jpg"
+				},
+				{
+					"name": "極品人聲《百聽不厭HIFI翻唱2CD》CD01",
+					"url": "https://archive.org/download/Hundreds-of-listeners-never-get-tired/Hundreds-of-listeners-never-get-tired_vbr.m3u",
+					"image": "https://archive.org/download/Hundreds-of-listeners-never-get-tired/__ia_thumb.jpg"
+				},
+				{
+					"name": "V.A・Rolls-Royce Creates Country Love Songs・Old Cowboys",
+					"url": "https://archive.org/download/rolls-royce-creates-country-love-songs/rolls-royce-creates-country-love-songs_vbr.m3u",
+					"image": "https://archive.org/download/rolls-royce-creates-country-love-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "鄧麗君・24K GOLD 金藏集・4CD・1995 日本天龍版",
+					"url": "https://archive.org/download/teresa-teng-24k-gold-collection-4cd/teresa-teng-24k-gold-collection-4cd_vbr.m3u",
+					"image": "https://archive.org/download/teresa-teng-24k-gold-collection-4cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "群星《品味人聲·HIFI懷舊篇 》3CD",
+					"url": "https://archive.org/download/taste-the-human-voice.hifi-nostalgia/taste-the-human-voice.hifi-nostalgia_vbr.m3u",
+					"image": "https://archive.org/download/taste-the-human-voice.hifi-nostalgia/__ia_thumb.jpg"
+				},
+				{
+					"name": "群星・Hi-Fi極品測試 Ⅳ・寂寞女人",
+					"url": "https://archive.org/download/need-for-test/need-for-test_vbr.m3u",
+					"image": "https://archive.org/download/need-for-test/__ia_thumb.jpg"
+				},
+				{
+					"name": "群星・發燒友女聲・愛的回響・2012",
+					"url": "https://archive.org/download/audiophile-female-vocal/audiophile-female-vocal_vbr.m3u",
+					"image": "https://archive.org/download/audiophile-female-vocal/__ia_thumb.jpg"
+				},
+				{
+					"name": "①《試音陳寧專輯・發燒歌曲・無損音質24K金碟3CD》CD1",
+					"url": "https://archive.org/download/chen-ning-album-fever-songs/chen-ning-album-fever-songs_vbr.m3u",
+					"image": "https://archive.org/download/chen-ning-album-fever-songs/__ia_thumb.jpg"
+				},
+				{
+					"name": "②《試音陳寧專輯・發燒歌曲・無損音質24K金碟3CD》CD2",
+					"url": "https://archive.org/download/chen-ning-album-fever-songs-cd2/chen-ning-album-fever-songs-cd2_vbr.m3u",
+					"image": "https://archive.org/download/chen-ning-album-fever-songs-cd2/__ia_thumb.jpg"
+				},
+				{
+					"name": "③《試音陳寧專輯・發燒歌曲・無損音質24K金碟3CD》CD3",
+					"url": "https://archive.org/download/chen-ning-album-fever-songs-cd3/chen-ning-album-fever-songs-cd3_vbr.m3u",
+					"image": "https://archive.org/download/chen-ning-album-fever-songs-cd3/__ia_thumb.jpg"
+				},
+				{
+					"name": "Focal The Spirit Of Sound (WH-117) CD11",
+					"url": "https://archive.org/download/focal-the-spirit-of-sound/focal-the-spirit-of-sound_vbr.m3u",
+					"image": "https://archive.org/download/focal-the-spirit-of-sound/__ia_thumb.jpg"
+				},
+				{
+					"name": "Analog Female Vocals ABC唱片 類比之聲 (德國版HD)2009",
+					"url": "https://archive.org/download/test_20211007/test_20211007_vbr.m3u",
+					"image": "https://archive.org/download/test_20211007/__ia_thumb.jpg"
+				},
+				{
+					"name": "王菲 灣",
+					"url": "https://archive.org/download/faye-wong-wan/faye-wong-wan_vbr.m3u",
+					"image": "https://archive.org/download/faye-wong-wan/__ia_thumb.jpg"
+				},
+				{
+					"name": "鄭秀文 Listen to Mi Birthday Gig (Live) CD (2022)",
+					"url": "https://archive.org/download/listen-to-mi-birthday-gig-sammi/listen-to-mi-birthday-gig-sammi_vbr.m3u",
+					"image": "https://archive.org/download/listen-to-mi-birthday-gig-sammi/__ia_thumb.jpg"
+				},
+				{
+					"name": "Shirley Horn・Light out of darkness",
+					"url": "https://archive.org/download/09.-bye-bye-love/09.-bye-bye-love_vbr.m3u",
+					"image": "https://archive.org/download/09.-bye-bye-love/__ia_thumb.jpg"
+				},
+				{
+					"name": "王菲・粵語經典專輯・日本母帶模擬之聲慢刻CD",
+					"url": "https://archive.org/download/faye-wong-cantonese-classic-album/faye-wong-cantonese-classic-album_vbr.m3u",
+					"image": "https://archive.org/download/faye-wong-cantonese-classic-album/__ia_thumb.jpg"
+				},
+				{
+					"name": "陳僖儀《All The Best 紀念全集 3CD》",
+					"url": "https://archive.org/download/all-the-best-3cd/all-the-best-3cd_vbr.m3u",
+					"image": "https://archive.org/download/all-the-best-3cd/__ia_thumb.jpg"
+				},
+				{
+					"name": "曼麗 - 濃情《頭版限量編號HQII》2022",
+					"url": "https://archive.org/download/manli-passiona/manli-passiona_vbr.m3u",
+					"image": "https://archive.org/download/manli-passiona/__ia_thumb.jpg"
+				}
+			]
+		}
+	]
 }
