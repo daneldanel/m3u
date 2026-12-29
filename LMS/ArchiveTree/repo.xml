@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<extensions>
+    <details>
+        <title lang="EN">My archive</title>
+    </details>
+    <plugins>
+        <plugin name="ArchiveTree" version="0.1" minTarget="8.0" maxTarget="*">
+            <title lang="EN">My archive</title>
+            <desc lang="EN">Play M3U playlists from a JSON tree hosted online.</desc>
+            <url>https://github.com/daneldanel/m3u/raw/refs/heads/main/LMS/ArchiveTree/ArchiveTree-0.1.zip</url>
+            <sha>EC2C41D40DC80AAB2905A6BE2FC23E9385139631</sha>
+            <creator>danel</creator>
+        </plugin>
+    </plugins>
+</extensions>
