@@ -8,7 +8,7 @@
             <title lang="EN">My archive</title>
             <desc lang="EN">Play M3U playlists from a JSON tree hosted online.</desc>
             <url>https://github.com/daneldanel/m3u/raw/refs/heads/main/LMS/ArchiveTree/ArchiveTree-0.3.zip</url>
-            <sha>1CA7A5A62601489A04C30A6108632AF1F3D4E582</sha>
+            <sha>C5FF9ADBE5B68F926B95ABA36CEA4ED52704EF38</sha>
             <creator>danel</creator>
         </plugin>
     </plugins>
